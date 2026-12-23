@@ -5,6 +5,7 @@
  "messageWarning": "No warning message set.",
  "title": "Config Update Available",
  "link": "",
+ "apkUrl": "",
  "website": "",
  "versionCode": 1
 }
