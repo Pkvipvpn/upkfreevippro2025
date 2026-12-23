@@ -1,11 +1,11 @@
 {
- "version": 31,
- "message": "Config version: 31\nWhat's new \n အားလုံးပဲ မဂ်လာပါ 36484833377377474737747488eyrhzbsijnfjdk \nAdmin👨‍💻 UPK",
+ "version": 32,
+ "message": "Config version: 32\nWhat's new \n အားလုံးပဲ မဂ်လာပါ 36484833377377474737747488eyrhzbsijnfjdk \nAdmin👨‍💻 UPK",
  "fileUrl": "https:\/\/raw.githubusercontent.com\/Pkvipvpn\/upkfreevippro2025\/main\/up.txt",
- "messageWarning": "No warning message set.",
- "title": "Config Update Available",
- "link": "",
- "apkUrl": "",
+ "messageWarning": "ZipNet VPN v1.3.5 update is required.",
+ "title": "ZipNet VPN v1.3.5",
+ "link": "https:\/\/github.com\/Pkvipvpn\/upkfreevippro2025\/releases\/download\/v.1.3.5\/app-release.apk",
+ "apkUrl": "https:\/\/github.com\/Pkvipvpn\/upkfreevippro2025\/releases\/download\/v.1.3.5\/app-release.apk",
  "website": "",
- "versionCode": 1
+ "versionCode": 31
 }
